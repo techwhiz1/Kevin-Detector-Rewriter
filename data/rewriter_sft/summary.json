@@ -1,0 +1,14 @@
+{
+  "train": {
+    "rows": 100,
+    "path": "data/rewriter_sft/train.jsonl"
+  },
+  "validation": {
+    "rows": 22,
+    "path": "data/rewriter_sft/validation.jsonl"
+  },
+  "test": {
+    "rows": 21,
+    "path": "data/rewriter_sft/test.jsonl"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "source_data": "/home/ubuntu/Model_Kevin_Stroy/data.csv",
+  "article_count": 143,
+  "style": {
+    "paragraphs_per_article": {
+      "mean": 9.02,
+      "median": 5.0,
+      "p25": 2.0,
+      "p75": 11.0
+    },
+    "words_per_paragraph": {
+      "mean": 83.92,
+      "median": 29.0,
+      "p25": 16.0,
+      "p75": 71.0
+    },
+    "words_per_sentence": {
+      "mean": 25.59,
+      "median": 23.0,
+      "p25": 17.0,
+      "p75": 32.0
+    },
+    "quote_marks_per_word": {
+      "mean": 0.03,
+      "median": 0.03,
+      "p25": 0.03,
+      "p75": 0.04
+    },
+    "common_phrases": [
+      "high grade",
+      "critical minerals",
+      "red lake",
+      "gold project",
+      "million ounces",
+      "long term",
+      "thunder bay",
+      "northern ontario",
+      "000 ounces",
+      "president ceo",
+      "ounces gold",
+      "red rock",
+      "indigenous communities",
+      "mineral resource",
+      "open pit",
+      "gold mines",
+      "cash flow",
+      "new gold",
+      "equinox gold",
+      "canada nickel",
+      "resource estimate",
+      "mining industry",
+      "northwestern ontario",
+      "rock tech",
+      "drill program",
+      "exploration program",
+      "supply chain",
+      "clean energy",
+      "island gold",
+      "bulk sample"
+    ],
+    "common_sentence_starts": [
+      "we are very pleased to",
+      "in an exclusive interview with",
+      "we are pleased to have",
+      "under the terms of the",
+      "the company is committed to",
+      "they are part of the",
+      "the unique copper-zinc orebody a",
+      "since its discovery in the",
+      "infrastructure including the company's vod",
+      "the project area is located",
+      "i am not going to",
+      "ontario is one of the",
+      "the projects consist of the",
+      "the golden highway project covers",
+      "the company announced in late",
+      "in the meantime the company",
+      "maps showing hole locations and",
+      "the windfall lake gold deposit",
+      "we look forward to working",
+      "the 2019 2020 winter drill"
+    ]
+  }
+}

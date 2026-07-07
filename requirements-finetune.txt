@@ -1,0 +1,7 @@
+accelerate>=0.33
+bitsandbytes>=0.43
+datasets>=2.20
+peft>=0.12
+protobuf>=4.25
+sentencepiece>=0.2
+transformers>=4.51
